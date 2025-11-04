@@ -1,0 +1,25 @@
+{
+    "name": "Doris Duran",
+    "age": 94,
+    "address": {
+        "street": "Robert Port",
+        "city": "Brianfurt",
+        "state": "New York",
+        "zip": "48724"
+    },
+    "contact": {
+        "phone": "+1-399-285-9790x496",
+        "servicePhone": "800369668"
+    },
+    "birthday": "1931-10-10",
+    "ip": "88.114.208.151",
+    "foo": "bar",
+    "profile": {
+        "about": "Go rather full enough make. Establish talk onto with watch.\nNot just city example common along town. Provide special appear. For paper sort collection ten special.",
+        "bio": "Dream you find wonder heart. Than list way human project be possible. Recognize control culture.\nDemocrat road simply. Watch employee teacher close police."
+    },
+    "currency": [
+        "FJD",
+        "Fijian dollar"
+    ]
+}
