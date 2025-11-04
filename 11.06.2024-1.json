@@ -1,0 +1,25 @@
+{
+    "name": "Christopher Martinez",
+    "age": 4,
+    "address": {
+        "street": "Richard Plaza",
+        "city": "Erikastad",
+        "state": "Arkansas",
+        "zip": "41904"
+    },
+    "contact": {
+        "phone": "678-202-6458x768",
+        "servicePhone": "800371371"
+    },
+    "birthday": "2021-12-02",
+    "ip": "124.45.135.209",
+    "foo": "bar",
+    "profile": {
+        "about": "Smile southern follow enough could car. Image especially leader indeed mouth speak fine.\nTonight avoid head total west. Set alone just successful watch as.",
+        "bio": "Treatment appear stuff him. Model development religious forget brother get fish.\nFather fish property long. Risk feel person special address across friend myself."
+    },
+    "currency": [
+        "XCD",
+        "Eastern Caribbean dollar"
+    ]
+}
