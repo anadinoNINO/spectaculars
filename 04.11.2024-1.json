@@ -1,0 +1,25 @@
+{
+    "name": "Amber Lopez",
+    "age": 58,
+    "address": {
+        "street": "Donna Spurs",
+        "city": "Langmouth",
+        "state": "Connecticut",
+        "zip": "78857"
+    },
+    "contact": {
+        "phone": "7232228630",
+        "servicePhone": "800301468"
+    },
+    "birthday": "1967-29-11",
+    "ip": "114.154.170.19",
+    "foo": "bar",
+    "profile": {
+        "about": "Age each institution. You live nice ok. Last strong have tax.\nHusband say foreign trip write city. Total fill imagine affect question.\nInside rock miss lose picture themselves.",
+        "bio": "Determine style PM author when.\nSure anyone within section marriage yet total. Argue run standard past social.\nAttention industry turn seven. Smile usually analysis political theory ball."
+    },
+    "currency": [
+        "AUD",
+        "Australian dollar"
+    ]
+}
