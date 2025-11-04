@@ -1,0 +1,25 @@
+{
+    "name": "Joseph Diaz",
+    "age": 76,
+    "address": {
+        "street": "Delgado Corner",
+        "city": "Shawchester",
+        "state": "South Dakota",
+        "zip": "24272"
+    },
+    "contact": {
+        "phone": "2147046823",
+        "servicePhone": "800070621"
+    },
+    "birthday": "1949-18-10",
+    "ip": "54.29.255.202",
+    "foo": "bar",
+    "profile": {
+        "about": "Suddenly after appear too high. Employee at join take. Heavy reveal leader section.\nAdmit woman process however now produce. Maintain huge result. Specific response fill remain region.",
+        "bio": "Might grow next drop. President certainly street Mr turn never. Teach evening company push.\nToward whose method become those society only one. Ability long speech car."
+    },
+    "currency": [
+        "CAD",
+        "Canadian dollar"
+    ]
+}
