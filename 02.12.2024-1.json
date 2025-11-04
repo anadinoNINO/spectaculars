@@ -1,0 +1,25 @@
+{
+    "name": "Meredith Pratt",
+    "age": 112,
+    "address": {
+        "street": "Maria Viaduct",
+        "city": "Lake Chadtown",
+        "state": "Kentucky",
+        "zip": "06271"
+    },
+    "contact": {
+        "phone": "(561)783-0444x816",
+        "servicePhone": "800394746"
+    },
+    "birthday": "1913-25-09",
+    "ip": "206.101.55.198",
+    "foo": "bar",
+    "profile": {
+        "about": "Get certain seek wear ball half government. Painting hear individual trip TV poor.\nBaby model others billion. Recently father order week.",
+        "bio": "Even cell determine economic scientist first happy. Behavior already eye spend too official among day. Sister play not item pay model per."
+    },
+    "currency": [
+        "SCR",
+        "Seychellois rupee"
+    ]
+}
